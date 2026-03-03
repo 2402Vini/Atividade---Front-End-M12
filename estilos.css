@@ -1,0 +1,198 @@
+/* =====================================================
+   1. VARIÁVEIS
+===================================================== */
+:root {
+  --cor-fundo: #0b1020;
+  --cor-superficie: #121a2f;
+  --cor-destaque: #37b6ff;
+  --cor-destaque-2: #8d5cff;
+  --cor-texto: #ecf0ff;
+  --cor-texto-sec: #b4bfdc;
+
+  --sombra: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+  --radius: 1rem;
+}
+
+/* =====================================================
+   2. RESET E BASE
+===================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  background: radial-gradient(circle at top right, #1b2750 0%, var(--cor-fundo) 45%);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+/* =====================================================
+   3. LAYOUT
+===================================================== */
+
+.layout-container {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 4.8rem 0;
+}
+
+.section__title {
+  font-size: clamp(1.6rem, 2.2vw, 2.4rem);
+  margin-bottom: 1.2rem;
+}
+
+/* =====================================================
+   4. COMPONENTES
+===================================================== */
+
+/* HEADER */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(0.6rem);
+  background: rgba(11, 16, 32, 0.75);
+  padding: 1rem 5vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  gap: 1.3rem;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: var(--cor-texto-sec);
+  transition: 0.3s;
+}
+
+.nav__link:hover {
+  color: var(--cor-destaque);
+}
+
+/* HERO */
+
+.hero {
+  display: flex;
+  gap: 4vw;
+  align-items: center;
+  padding: 8vh 0;
+}
+
+.hero__content {
+  flex: 1;
+}
+
+.hero__tag {
+  color: var(--cor-destaque);
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.hero__title {
+  font-size: clamp(1.8rem, 2.6vw, 3.2rem);
+  margin-bottom: 1rem;
+}
+
+.hero__text {
+  color: var(--cor-texto-sec);
+  max-width: 42ch;
+}
+
+/* BOTÃO REUTILIZÁVEL */
+
+.button {
+  display: inline-block;
+  margin-top: 1.4rem;
+  padding: 0.85em 1.4em;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(130deg, var(--cor-destaque), var(--cor-destaque-2));
+  transition: 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+/* CARD (REUTILIZÁVEL) */
+
+.card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  box-shadow: var(--sombra);
+  padding: 1.2rem;
+}
+
+/* GRID SERVIÇOS */
+
+.services__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+
+/* FORM */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.form__input,
+.form__textarea {
+  padding: 0.75rem;
+  border-radius: 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(4, 8, 20, 0.6);
+  color: #fff;
+}
+
+/* FOOTER */
+
+.footer {
+  text-align: center;
+  padding: 1.3rem 4vw;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--cor-texto-sec);
+}
+
+/* =====================================================
+   5. RESPONSIVIDADE
+===================================================== */
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+  }
+}

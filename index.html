@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agência Criativa Web</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#home" class="header__logo">Agência Criativa Web</a>
+
+    <nav class="nav">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#sobre" class="nav__link">Sobre Nós</a></li>
+        <li><a href="#servicos" class="nav__link">Serviços</a></li>
+        <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+        <li><a href="#contato" class="nav__link">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="layout-container">
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero__content">
+        <p class="hero__tag">Design digital com estratégia</p>
+        <h1 class="hero__title">
+          Transformamos ideias em experiências digitais memoráveis.
+        </h1>
+        <p class="hero__text">
+          Unimos criatividade, tecnologia e resultados para fortalecer a presença da sua marca em todos os canais.
+        </p>
+        <a href="#contato" class="button">Fale com a nossa equipe</a>
+      </div>
+
+      <div class="hero__image">
+        <img
+          src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=960&q=80"
+          alt="Equipe de design analisando protótipos"
+        />
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <h2 class="section__title">Sobre Nós</h2>
+      <p>
+        A Agência Criativa Web nasceu para ajudar empresas a se destacarem no ambiente digital.
+        Nosso time multidisciplinar combina design centrado no usuário, desenvolvimento moderno
+        e comunicação de marca para criar soluções impactantes.
+      </p>
+
+      <div class="services__grid">
+        <article class="card">
+          <h3>Inovação</h3>
+          <p>Buscamos tendências e tecnologia para entregar soluções atuais e eficientes.</p>
+        </article>
+
+        <article class="card">
+          <h3>Colaboração</h3>
+          <p>Trabalhamos lado a lado com os clientes em todas as etapas do projeto.</p>
+        </article>
+
+        <article class="card">
+          <h3>Resultados</h3>
+          <p>Projetos guiados por metas reais de negócio, performance e experiência.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="section">
+      <h2 class="section__title">Serviços</h2>
+
+      <div class="services__grid">
+        <article class="card">
+          <h3>Design Gráfico</h3>
+          <p>Peças digitais e impressas com identidade visual forte e estratégica.</p>
+        </article>
+
+        <article class="card">
+          <h3>Desenvolvimento Web</h3>
+          <p>Sites responsivos, rápidos e otimizados para SEO e conversão.</p>
+        </article>
+
+        <article class="card">
+          <h3>Branding</h3>
+          <p>Construção de marca com posicionamento, voz e personalidade coerentes.</p>
+        </article>
+
+        <article class="card">
+          <h3>UX/UI Design</h3>
+          <p>Interfaces intuitivas e experiências que melhoram a jornada do usuário.</p>
+        </article>
+
+        <article class="card">
+          <h3>Gestão de Conteúdo</h3>
+          <p>Planejamento e produção de conteúdo para presença digital consistente.</p>
+        </article>
+
+        <article class="card">
+          <h3>Consultoria Digital</h3>
+          <p>Diagnóstico, estratégia e acompanhamento para acelerar resultados online.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="section">
+      <h2 class="section__title">Depoimentos</h2>
+
+      <div class="services__grid">
+        <blockquote class="card">
+          “A equipe entendeu nossa visão e entregou um site incrível.”
+          <cite>— Marina Costa</cite>
+        </blockquote>
+
+        <blockquote class="card">
+          “Nosso branding ficou muito mais profissional.”
+          <cite>— Rafael Lima</cite>
+        </blockquote>
+
+        <blockquote class="card">
+          “Criatividade e organização em cada etapa.”
+          <cite>— Paula Mendes</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <h2 class="section__title">Contato</h2>
+
+      <div class="services__grid">
+
+        <div class="card">
+          <p><strong>Endereço:</strong> Av. das Ideias, 245 - São Paulo, SP</p>
+          <p><strong>Telefone:</strong> (11) 99999-1234</p>
+          <p><strong>E-mail:</strong> contato@agenciacriativaweb.com</p>
+        </div>
+
+        <form class="card form">
+          <label>Nome</label>
+          <input type="text" class="form__input" required />
+
+          <label>E-mail</label>
+          <input type="email" class="form__input" required />
+
+          <label>Mensagem</label>
+          <textarea class="form__textarea" rows="5" required></textarea>
+
+          <button type="submit" class="button">Enviar mensagem</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Agência Criativa Web. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
